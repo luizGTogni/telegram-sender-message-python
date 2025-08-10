@@ -1,12 +1,7 @@
-import json
 import pika
 from pika.adapters.blocking_connection import BlockingChannel
 from configs.rabbitmq_configs import rabbitmq_infos
-
-def rabbitmq_callback(ch, method, properties, body) -> None:
-    message = body.decode("utf-8")
-    formatted_message = json.loads(message)
-    print(formatted_message)
+from .callback import rabbitmq_callback
 
 class RabbitMQConsumer:
     def __init__(self) -> None:
