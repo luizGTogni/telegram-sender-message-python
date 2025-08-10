@@ -36,4 +36,4 @@ class RabbitMQPublisher:
         )
 
 rabbitmq_publisher = RabbitMQPublisher()
-rabbitmq_publisher.send_message({ "message": "Hello World consumer" })
+rabbitmq_publisher.send_message({ "msg": "I'm here in the consumer" })
